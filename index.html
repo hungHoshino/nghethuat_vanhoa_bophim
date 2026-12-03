@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Bộ phim | văn hóa</title>
+    <style>
+        .content_head{
+            width:1500px;
+            height:100px;
+            background: linear-gradient(150deg, rgb(18, 130, 5), rgb(3, 150, 12), rgb(119, 221, 3));
+            margin-top: -20px;
+            border-radius: 10px;
+            display: flex;
+            box-shadow: rgb(0 , 0, 0, 0.6) 0 5px 20px;
+        }
+        .Logo_web{
+            width:400px;
+            height:70px;
+            background: linear-gradient(150deg, rgb(248, 0, 0), rgb(229, 106, 6), rgb(199, 139, 1));
+            margin-top: 17px;
+            margin-left: 20px;
+            border: 2px solid black;
+            border-radius: 2px 10px 2px 10px;
+            box-shadow: rgb(0 , 0, 0, 0.6) 0 5px 10px;
+            display: flex;
+
+        }
+        .Logo_web h1{
+            color:rgb(239, 228, 19);    
+            margin-left: 15px;
+            margin-top:20px;
+
+        }
+        .Logo_web p{
+            color:rgb(3, 3, 0);
+            font-size: 15px;
+            margin-top: 40px;
+        }
+        .Logo_web h2{
+            color:rgb(255, 255, 255);
+            background: linear-gradient(90deg, #ff416c, #ff4b2b, #1fa2ff, #12d8fa);
+            margin-top: 23px;
+            border-radius: 20px;
+            font-size: 30px;
+            margin-left: 5px;
+        }
+        .page_content{
+            width:900px;
+            height:70px;
+            background: rgb(49, 93, 2);
+            margin-top: 20px;
+            margin-left: 90px;
+            border-radius: 20px;
+            box-shadow: rgb(24, 22, 22) 0 4px 20px;
+            display: flex;
+           
+        }
+        .page_content button{
+            width:150px;
+            height:50px;
+            margin: 20px;
+            margin-top: 10px;
+            border-radius: 20px;
+            border: none;
+            background: rgb(43, 73, 8);
+            border-bottom: 2px solid #fff;
+            cursor: pointer;
+            transition: 0.5s;
+            
+            
+
+
+        }
+        .page_content button:hover{
+            box-shadow: rgba(244, 224, 5, 0.6) 0 5px 10px;
+        }
+        .page_content button a{
+            color:white;
+            text-decoration: white;
+            font-size: 20px;
+            transition: 0.5s;
+            
+
+        }
+        .page_content button :hover {
+            
+            color:antiquewhite;
+
+        }
+        .bophim_ten{
+            width:200px;
+            height:50px;
+            background: linear-gradient(150deg, rgb(18, 118, 12), rgb(18, 126, 63));
+            border-radius: 20px;
+            margin-left: 600px;
+            color:white;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            box-shadow: rgb(24, 22, 22) 0 10px 15px;
+            text-align: center;
+            
+
+        }
+         .bophim_ten h1{
+            padding-top:6px;
+            
+         }
+         .text_body{
+            width:600px;
+            height:240px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 20px;
+            margin-left: 400px;
+            margin-top: 50px;
+            box-shadow: rgba(244, 224, 5, 0.6) 0 10px 15px;
+         }
+        .text_body p{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color:#ccc;
+            font-size: 20px;
+            display: flex;
+            margin-top: 30px;
+            margin-left: 20px;
+        }
+        .text_body h2{
+            color:red;
+            font-size: 25px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            display: flex;
+            margin-left: 170px;
+            margin-top: -43px;
+        }
+        .text_body h3{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 20px;
+            color:yellow;
+            margin-left: 220px;
+            margin-top: -45px;
+        }
+        .text_body h4{
+            font-size: 24px;
+            color:white;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif   ;
+            padding: 20px;
+        }
+        .movie{
+            width:98%;
+            height:500px;
+            background: linear-gradient(150deg, rgb(230, 23, 23), rgb(245, 170, 7), rgb(105, 24, 36));
+            border-radius: 30px;
+            box-shadow: rgb(239, 228, 19) 0 10px 15px;
+            margin-top:50px ;
+        }
+        .movie h1{
+            color:white;
+            font-size: 40px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin-left: 50px;
+            margin-top: 40px;
+           
+
+        
+        }
+        .luatruyenthong{
+            width:350px;
+            height:300px;
+           overflow: hidden;
+            margin-left: 200px;
+            border-radius: 20px;
+            background:linear-gradient(150deg, rgb(11, 102, 144), rgb(178, 4, 201));
+            box-shadow: rgb(119, 221, 3) 0 10px 20px;
+        }
+        .img_luatruyenthong{
+            width:150px;
+            height:160px;
+            
+            border-radius: 10px;
+            display: flex;
+            margin-left: 120px;
+            margin-top: 5px;
+            transition: 0.4s all ;
+            z-index: 2;
+            position: relative;
+            
+        }
+        .img_luatruyenthong img{
+            border-radius: 10px;
+            box-shadow:rgb(0, 0,0,1) 0 10px 15px ;
+            transition: 0.3s;
+            z-index: 2;
+            position: relative;
+            transition: 0.4s all ease-out;
+            
+
+        }
+        .img_luatruyenthong img:hover{
+            transform: scale(1.04);
+        }
+        .img_luatruyenthong.open_luatruyenthong{
+            width:500px;
+            height:300px;
+            border-radius: none;
+            margin-left:60px;
+
+        }
+        .luatruyenthong h2{
+            color:white;
+            font-size: 20px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin-left: 15px;
+        }
+        .noidungphim_luatruyenthong{
+            width:200px;
+            height:40px;
+            border: none;
+            border-radius: 20px;
+            box-shadow: rgb(0, 0,0,0.6) 0 10px 15px;
+            display: flex;
+            margin-left: 80px;
+            background: linear-gradient(150deg, rgb(28, 240, 4), rgb(145, 218, 19));
+            transition: 0.4s;
+
+        }
+        .noidungphim_luatruyenthong h1{
+            font-size: 20px;
+            display: flex;
+            color:black;
+            margin-top: 7px;
+            margin-left: 30px;
+        }
+        .noidungphim_luatruyenthong:hover{
+            transform: scale(1.1);
+            box-shadow: rgb(11, 102, 144) 0 10px 15px;
+        }
+        
+        .duduxanh{
+            width:350px;
+            height:300px;
+           overflow: hidden;
+            margin-left: 600px;
+            border-radius: 20px;
+            margin-top: -300px;
+            background:linear-gradient(150deg, rgb(11, 102, 144), rgb(178, 4, 201));
+            box-shadow: rgb(119, 221, 3) 0 10px 20px;
+        }
+        .img_duduxanh{
+            width:150px;
+            height:160px;
+            
+            border-radius: 10px;
+            display: flex;
+            margin-left: 120px;
+            margin-top: 5px;
+            transition: 0.4s all ;
+            z-index: 2;
+            position: relative;
+            
+        }
+        .img_duduxanh img{
+            border-radius: 10px;
+            box-shadow:rgb(0, 0,0,1) 0 10px 15px ;
+            transition: 0.3s;
+            z-index: 2;
+            position: relative;
+            transition: 0.4s all ease-out;
+            
+
+        }
+        .img_duduxanh img:hover{
+            transform: scale(1.04);
+        }
+        .img_duduxanh.open_duduxanh{
+            width:500px;
+            height:300px;
+            border-radius: none;
+            margin-left:60px;
+
+        }
+        .duduxanh h2{
+            color:white;
+            font-size: 20px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin-left:110px;
+        }
+        .noidungphim_duduxanh{
+            width:200px;
+            height:40px;
+            border: none;
+            border-radius: 20px;
+            box-shadow: rgb(0, 0,0,0.6) 0 10px 15px;
+            display: flex;
+            margin-left: 80px;
+            background: linear-gradient(150deg, rgb(28, 240, 4), rgb(145, 218, 19));
+            transition: 0.4s;
+
+        }
+        .noidungphim_duduxanh h1{
+            font-size: 20px;
+            display: flex;
+            color:black;    
+            margin-top: 7px;
+            margin-left: 30px;
+        }
+        .noidungphim_duduxanh:hover{
+            transform: scale(1.1);
+            box-shadow: rgb(11, 102, 144) 0 10px 15px;
+        }
+        .hoacovang{
+            width:350px;
+            height:300px;
+           overflow: hidden;
+            margin-left: 1000px;
+            border-radius: 20px;
+            margin-top: -300px;
+            background:linear-gradient(150deg, rgb(11, 102, 144), rgb(178, 4, 201));
+            box-shadow: rgb(119, 221, 3) 0 10px 20px;
+        }
+        .img_hoacovang{
+            width:150px;
+            height:160px;
+            
+            border-radius: 10px;
+            display: flex;
+            margin-left: 120px;
+            margin-top: 5px;
+            transition: 0.4s all ;
+            z-index: 2;
+            position: relative;
+            
+        }
+        .img_hoacovang img{
+            border-radius: 10px;
+            box-shadow:rgb(0, 0,0,1) 0 10px 15px ;
+            transition: 0.3s;
+            z-index: 2;
+            position: relative;
+            transition: 0.4s all ease-out;
+            
+
+        }
+        .img_hoacovang img:hover{
+            transform: scale(1.04);
+        }
+        .img_hoacovang.open_hoacovang{
+            width:500px;
+            height:300px;
+            border-radius: none;
+            margin-left:60px;
+
+        }
+        .hoacovang h2{
+            color:white;
+            font-size: 20px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin-left:40px;
+        }
+        .noidungphim_hoacovang{
+            width:200px;
+            height:40px;
+            border: none;
+            border-radius: 20px;
+            box-shadow: rgb(0, 0,0,0.6) 0 10px 15px;
+            display: flex;
+            margin-left: 80px;
+            background: linear-gradient(150deg, rgb(28, 240, 4), rgb(145, 218, 19));
+            transition: 0.4s;
+
+        }
+        .noidungphim_hoacovang h1{
+            font-size: 20px;
+            display: flex;
+            color:black;    
+            margin-top: 7px;
+            margin-left: 30px;
+        }
+        .noidungphim_hoacovang:hover{
+            transform: scale(1.1);
+            box-shadow: rgb(11, 102, 144) 0 10px 15px;
+        }
+        .background_hoacovang{
+            width:100%;
+            height:1200px;
+            background:rgba(0, 0, 0, 0.7);
+            z-index: 2;
+            position: relative;
+            margin-top: -1200px;
+            display: flex;
+            transition: all 0.4s ease;
+        }
+        .card_hoacovang{
+            width:500px;
+            height:600px;
+            background: linear-gradient(159deg, rgb(255, 255, 255), rgb(172, 162, 162), rgb(235, 235, 235));
+            overflow: hidden;
+            margin-left: 500px;
+            margin-top: 240px;
+            border-radius: 20px;
+            box-shadow: rgb(4, 248, 187) 0 10px 20px;
+            
+
+        }
+        .close_background_hoacovang{
+            width:40px;
+            height:40px;
+            border-radius: 50%;
+            background: linear-gradient(150deg, rgb(231, 7, 7), rgb(125, 6, 6));
+            border: none;
+            margin-left: 440px;
+            margin-top: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+            color:white;
+        }
+        .close_background_hoacovang i{
+            font-size: 20px;
+        }
+        .close_background_hoacovang:hover{
+            transform: scale(1.1);
+        }
+        .card_hoacovang img{
+            width:200px;
+            height:300px;
+            margin-left: 160px;
+            border-radius: 10px;
+            gap: 600px;
+            box-shadow: rgb(119, 221, 3)0 10px 10px;
+
+
+        }
+        .card_hoacovang p{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            padding: 10px;
+        }
+        .background_hoacovang.hide_hoacovang{
+            visibility: hidden;
+            opacity: 0;
+        }
+        
+        .background_duduxanh{
+            width:100%;
+            height:1200px;
+            background:rgba(0, 0, 0, 0.7);
+            z-index: 2;
+            position: relative;
+            margin-top: -1000px;
+            display: flex;
+            transition: all 0.4s ease;
+        }
+        .card_duduxanh{
+            width:500px;
+            height:720px;
+            background: linear-gradient(159deg, rgb(255, 255, 255), rgb(172, 162, 162), rgb(235, 235, 235));
+            overflow: hidden;
+            margin-left: 500px;
+            margin-top: 140px;
+            border-radius: 20px;
+            box-shadow: rgb(4, 248, 187) 0 10px 20px;
+            
+
+        }
+        .close_background_duduxanh{
+            width:40px;
+            height:40px;
+            border-radius: 50%;
+            background: linear-gradient(150deg, rgb(231, 7, 7), rgb(125, 6, 6));
+            border: none;
+            margin-left: 440px;
+            margin-top: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+            color:white;
+        }
+        .close_background_duduxanh i{
+            font-size: 20px;
+        }
+        .close_background_duduxanh:hover{
+            transform: scale(1.1);
+        }
+        .card_duduxanh img{
+            width:200px;
+            height:300px;
+            margin-left: 160px;
+            border-radius: 10px;
+            gap: 600px;
+            box-shadow: rgb(119, 221, 3)0 10px 10px;
+
+
+        }
+        .card_duduxanh p{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            padding: 10px;
+        }
+        .background_duduxanh.hide_duduxanh{
+            visibility: hidden;
+            opacity: 0;
+        }
+        .background_luatruyenthong{
+            width:100%;
+            height:1200px;
+            background:rgba(0, 0, 0, 0.7);
+            z-index: 2;
+            position: relative;
+            margin-top: -1000px;
+            display: flex;
+            transition: all 0.4s ease;
+        }
+        .card_luatruyenthong{
+            width:500px;
+            height:500px;
+            background: linear-gradient(159deg, rgb(255, 255, 255), rgb(172, 162, 162), rgb(235, 235, 235));
+            overflow: hidden;
+            margin-left: 500px;
+            margin-top: 420px;
+            border-radius: 20px;
+            box-shadow: rgb(4, 248, 187) 0 10px 20px;
+            
+
+        }
+        .close_background_luatruyenthong{
+            width:40px;
+            height:40px;
+            border-radius: 50%;
+            background: linear-gradient(150deg, rgb(231, 7, 7), rgb(125, 6, 6));
+            border: none;
+            margin-left: 440px;
+            margin-top: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+            color:white;
+        }
+        .close_background_luatruyenthong i{
+            font-size: 20px;
+        }
+        .close_background_luatruyenthong:hover{
+            transform: scale(1.1);
+        }
+        .card_luatruyenthong img{
+            width:200px;
+            height:300px;
+            margin-left: 160px;
+            border-radius: 10px;
+            gap: 600px;
+            box-shadow: rgb(119, 221, 3)0 10px 10px;
+
+
+        }
+        .card_luatruyenthong p{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            padding: 10px;
+        }
+        .background_luatruyenthong.hide_luatruyenthong{
+            visibility: hidden;
+            opacity: 0;
+        }
+        .end_content{
+            width: 100%;
+            height:300px;
+            background: linear-gradient(150deg, rgb(33, 234, 7), rgb(4, 117, 17));
+            overflow: hidden;
+            margin-top: 100px;
+            box-shadow: rgb(0, 0, 0) 0 5px 15px;
+        }
+        .text_end{
+            width:800px;
+            height:200px;
+            background: rgb(53, 130, 2);
+            margin-top: 50px;
+            margin-left: 30px;
+            border-radius: 20px;
+            box-shadow: rgba(0 , 0, 0, 0.6) 0 6px 10px;
+
+        }
+        .nguoi_lam{
+            display: flex;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 20px;
+            margin-left: 20px;
+
+        }
+        .nguoi_lam p{
+            color:#ccc;
+
+        }
+        .nguoi_lam img{
+            width:50px;
+            height:50px;
+            border-radius: 50%; 
+            margin-top: 5px;
+            margin-left: 20px;
+            border: 3px solid black;
+            transition: 0.2s;
+        }
+        .nguoi_lam img:hover{
+            transform: scale(3) ;
+        }
+        .text_end h3{
+            color:#ccc;
+            margin-left: 20px;
+
+        }
+        .text_end h2{
+            color:#ccc;
+            margin-left: 20px;
+            
+        }
+        .text_end a{
+            text-decoration: #12d8fa;
+            cursor: pointer;
+            padding-left: 500px;
+            display: flex;
+            margin-top: -40px;
+        }
+        .logo_end{
+            width:610px;
+            height:200px;
+            display: flex;
+            margin-left: 870px;
+            margin-top: -200px;
+            background: white;
+            border-radius: 20px;
+            box-shadow:rgba(0 , 0, 0, 0.6) 0 5px 10px;
+
+        }
+        .logo_end h1{
+            color:white;
+            background: linear-gradient(150deg, rgb(20, 105, 234), rgba(146, 4, 223, 0.992), rgba(234, 8, 250, 0.175));
+            height:40px;
+            font-size: 40px;
+            margin-left: 20px;
+            border-radius: 20px;
+            width:400px;
+            margin-top: 80px;
+            box-shadow: rgb(11, 114, 225) 0 20px 20px;
+        }
+        .logo_end p{
+            font-size: 30px;
+            margin-left:5px ;
+            margin-top: 90px;
+
+        }
+        .logo_end h2{
+            font-size: 40px;
+            background: linear-gradient(150deg, rgb(94, 235, 12), rgb(205, 231, 12), rgba(237, 133, 6, 0.967));
+            height:40px;
+            border-radius: 20px;
+            margin-top:80px;
+            width:300px;
+            box-shadow: rgb(201, 14, 73) 0 20px 20px;
+        }
+        .logo_end img{
+            margin-left: 40px;
+            height:80%;
+            margin-top: 10px;
+        }
+
+
+
+        
+    </style>
+</head>
+<body>
+    <div class = "content_head">
+        <div class = "Logo_web">
+            <h1>𝓝𝓰𝓱ệ 𝓽𝓱𝓾ậ𝓽</h1>
+            <p>&</p>
+            <h2>𝓥ă𝓷 𝓱ó𝓪</h2>
+        </div>
+        <div class = "page_content">
+            <button class = "btn_home">
+                <a href = "https://hunghoshino.github.io/nghethuat_vanhoa/">Trang chủ</a>
+            </button>
+            <button class = "btn_music">
+                <a href = "https://hunghoshino.github.io/nghethuat_vanhoa_amnhac/">ÂM nhạc</a>
+            </button>
+            <button class = "btn_movie">
+                <a href = "https://hunghoshino.github.io/nghethuat_vanhoa_bophim/">Bộ phim</a>
+            </button>
+            <button class = "btn_explore">
+                <a href = "https://hunghoshino.github.io/nghethuat_vanhoa_khampha/">Khám phá</a>
+            </button>
+        </div>
+
+    </div>
+    <div class = "content_body">
+        <div class = "bophim_ten">
+            <h1>Bộ phim</h1>
+        </div>
+        <div class = "text_body">
+            <p>Tìm hiểu phim về </p>
+            <h2>Việt</h2>
+            <h3>Nam</h3>
+            <h4>Bộ phim chiếu về Việt Nam không chỉ nói về những giá trị văn hóa đẹp đẽ mà còn là những trang sử hào hùng, khốc liệt về năm tháng chiến tranh của ông cha ta</h4>
+        </div>
+        <div class = "movie">
+            <h1>Bộ phim</h1>
+            <div class = "luatruyenthong">
+                <div class = "img_luatruyenthong ">
+                    <img src = "https://cdn.nhandan.vn/images/PeiW1NIfyq5HneoGHB4ujoN6uYwH07b_XQrE3RGq5rKz5EEiVQ6RVhUDsWT410SbzsXb4a2QRWXCOJHrI6h3aUqyNCqnwf-wwO49mmo0Gj0/poster-flammes-traditionnelles-lorient-copy.png.avif">
+
+                </div>
+                <h2>Những bàn tay giữ lửa truyền thống</h2>
+                <button class = "noidungphim_luatruyenthong">
+                    <h1>Nội dung phim</h1>
+                </button>
+            
+            </div>
+            <div class = "duduxanh">
+                <div class = "img_duduxanh ">
+                    <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm96KcF_GwxRaSrIk6eoBRrAfY5zUQUqyMfPcjPNPiOw&s=10">
+
+
+                </div>
+                <h2>Mùi đu đủ xanh</h2>
+                <button class = "noidungphim_duduxanh">
+                    <h1>Nội dung phim</h1>
+                </button>
+            
+            </div>
+            <div class = "hoacovang">
+                <div class = "img_hoacovang ">
+                    <img src = "https://img.idesign.vn/2018/06/03/idesign_filmsvietnam_04.jpg">
+
+                </div>
+                <h2>Tôi thấy hoa vàng trên cỏ xanh</h2>
+                <button class = "noidungphim_hoacovang">
+                    <h1>Nội dung phim</h1>
+                </button>
+            
+            </div>
+        </div>
+    </div>
+    <div class = "background_luatruyenthong hide_luatruyenthong">
+        <div class = "card_luatruyenthong">
+            <button class = "close_background_luatruyenthong">
+                <i class='bx bx-x'></i>
+            </button>
+            <img src = "https://cdn.nhandan.vn/images/PeiW1NIfyq5HneoGHB4ujoN6uYwH07b_XQrE3RGq5rKz5EEiVQ6RVhUDsWT410SbzsXb4a2QRWXCOJHrI6h3aUqyNCqnwf-wwO49mmo0Gj0/poster-flammes-traditionnelles-lorient-copy.png.avif">
+            <p>Nội dung phim: Phim theo chân những người thợ, nghệ nhân gắn bó lâu năm với nghề thủ công, cho thấy sự kiên nhẫn, tâm huyết và kỹ năng tích lũy qua nhiều thế hệ.</p>
+        </div>
+    </div>
+    <div class = "background_duduxanh hide_duduxanh">
+        <div class = "card_duduxanh">
+            <button class = "close_background_duduxanh">
+                <i class='bx bx-x'></i>
+            </button>
+            <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm96KcF_GwxRaSrIk6eoBRrAfY5zUQUqyMfPcjPNPiOw&s=10">
+            <p>Nội dung phim: Bộ phim xoay quanh nhân vật Mùi, một cô bé ôn hòa và luôn tò mò về thế giới xung quanh. Cô đi ở cho một gia đình buôn vải ở Sài Gòn khoảng những năm 1950. Trong gia đình này, người vợ sống cùng chồng và mẹ chồng là trụ cột chính, gánh vác công việc, trong khi đó, chồng chỉ biết chơi bời. Ông chồng hay ôm tiền gia đình bỏ đi đến khi hết tiền lại quay về và lần cuối cùng ông quay về lại mang trong mình bao nhiêu là bệnh tật và qua đời không lâu sau đó.
+
+Mười năm sau, gia đình Mùi giúp việc rơi vào hoàn cảnh khó khăn. Thế rồi, Mùi trở thành người giúp việc cho một nghệ sĩ dương cầm tên Khuyên. Anh vốn đã đính ước tuy nhiên vì đam mê dương cầm lại ít thời gian bên hôn thê, càng về sau hai người có nhiều bất hoà. Giữa lúc này tình cảm giữa Khuyên và Mùi nảy nở và sau đó hôn lễ của Khuyên dù đã định trước đã bị huỷ bỏ khi hôn thê anh phát hiện ra điều này. Khuyên bắt đầu dạy Mùi cách đọc và viết cũng như cách cư xử để trở thành một quý bà. Phim kết thúc với cảnh một cô gái Mùi đang đọc thơ cho chồng mình, đứa con chưa ra đời và người chủ nhà bây giờ chính là chồng mình.</p>
+        </div>
+    </div>
+    <div class = "background_hoacovang hide_hoacovang">
+        <div class = "card_hoacovang">
+            <button class = "close_background_hoacovang">
+                <i class='bx bx-x'></i>
+            </button>
+            <img src = "https://img.idesign.vn/2018/06/03/idesign_filmsvietnam_04.jpg">
+            <p>Nội dung phim: “Tôi thấy hoa vàng trên cỏ xanh” là một câu chuyện đầy xúc cảm về quê hương, về gia đình, về thời niên thiếu của mỗi người. Cậu bé Tường ngây thơ, đầy tình thương trong khi Thiều là người anh trai ích kỷ, hẹp hòi đến tàn nhẫn. Bên cạnh tình cảm anh em với những yêu thương, ghen ghét, đố kỵ, hối tiếc, ăn năn… còn là tình cảm bạn bè, kỷ niệm thời thơ ấu của lũ trẻ nhà quê nghèo ở miền Trung cuối những năm 1980. Ở đó có những cuộc cãi vã, đánh nhau; những trò chơi trẻ con thú vị; những giấc mơ cổ tích công chúa, hoàng tử; những hờn giận vu vơ, rung động đầu đời…</p>
+        </div>
+    </div>
+    <div class = "end_content">
+        <div class = "text_end">
+            <div class = "nguoi_lam">
+                <p>Người làm web: Hùng hoshino</p>
+                <img src = "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/d422861fded188c320f1690012ef5811~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=d04997b6&x-expires=1796115600&x-signature=qNkJOSckMFrK4JU0Jh5Uk7poH6w%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3">
+                
+
+            </div>
+            <h3>Lên ý tưởng: Vào ngày 27/11/2026</h3>
+            <h2>Tìm hiểu thêm về văn hóa tại các website :</h2>
+            <a href = " http://www.ichlinks.com/">  http://www.ichlinks.com/</a>
+        </div>
+        <div class = "logo_end">
+            <h1> Nghệ thuật</h1>
+            <p>&</p>
+            <h2>Văn hóa</h2>
+            <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLZsiL3f9ltxNLgRJsuO2mCZJExtft4USmHxqcUfCvnA&s=10">
+        </div>
+    </div>
+    <script>
+        var truyenlua = document.querySelector('.img_luatruyenthong')
+        var open_truyenlua = document.querySelector('.img_luatruyenthong  img')
+        var duduxanh = document.querySelector('.img_duduxanh')
+        var open_duduxanh = document.querySelector('.img_duduxanh img')
+        var hoacovang = document.querySelector('.img_hoacovang')
+        var open_hoacovang = document.querySelector('.img_hoacovang img')
+        var bg_hoacovang = document.querySelector('.background_hoacovang')
+        var open_bg_hoacovang = document.querySelector('.noidungphim_hoacovang')
+        var close_bg_hoacovang = document.querySelector('.close_background_hoacovang')
+        var bg_duduxanh = document.querySelector('.background_duduxanh')
+        var open_bg_duduxanh = document.querySelector('.noidungphim_duduxanh')
+        var closse_bg_duduxanh = document.querySelector('.close_background_duduxanh')
+        var bg_luatuyenthong = document.querySelector('.background_luatruyenthong')
+        var open_bg_luatruyenthong = document.querySelector('.noidungphim_luatruyenthong')
+        var close_bg_luatruyenthong = document.querySelector('.close_background_luatruyenthong')
+        function open1(){
+            truyenlua.classList.toggle('open_luatruyenthong')
+        }
+        open_truyenlua.addEventListener('click', open1)
+        function open2(){
+            duduxanh.classList.toggle('open_duduxanh')
+        }
+        open_duduxanh.addEventListener('click', open2)
+        function open3(){
+            hoacovang.classList.toggle('open_hoacovang')
+        }
+        open_hoacovang.addEventListener('click', open3)
+        function open_hoacovang1(){
+            bg_hoacovang.classList.toggle('hide_hoacovang')
+        }
+        open_bg_hoacovang.addEventListener('click', open_hoacovang1)
+        function close_hoacovang(){
+            bg_hoacovang.classList.toggle('hide_hoacovang')
+        }
+        close_bg_hoacovang.addEventListener('click', close_hoacovang)
+        function open_duduxanh1(){
+            bg_duduxanh.classList.toggle('hide_duduxanh')
+        }
+        open_bg_duduxanh.addEventListener('click',open_duduxanh1)
+        function close_duduxanh(){
+            bg_duduxanh.classList.toggle('hide_duduxanh')
+        }
+        closse_bg_duduxanh.addEventListener('click', close_duduxanh)
+        function open_luatruyenthong1(){
+            bg_luatuyenthong.classList.toggle('hide_luatruyenthong')
+        }
+        open_bg_luatruyenthong.addEventListener('click', open_luatruyenthong1)
+        function close_luatruyenthong(){
+            bg_luatuyenthong.classList.toggle('hide_luatruyenthong')
+        }
+        close_bg_luatruyenthong.addEventListener('click', close_luatruyenthong)
+    </script>
+    
+</body>
+</html>
